@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+.env
+
+# Generated data layers
+/bronze/
+/silver/
+/gold/

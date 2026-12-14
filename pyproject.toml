@@ -1,0 +1,12 @@
+[project]
+name = "new-med"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "pandas>=3.1.2",
+    "pytest>=9.2.0",
+    "selenium==4.44.0",
+]
